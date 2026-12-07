@@ -175,7 +175,8 @@ body {
 
 .card .project-bio h3, .card .project-bio a {
   font-size: 0.9rem;
-  color: #fff !important;
+  color: #16a5ff !important;
+  text-decoration: underline;
 }
 
 .project-info {
@@ -193,9 +194,11 @@ body {
   position: relative;
   top: 160px;
   left: 10px;
-  background: #101010;;
+  background: #f5f5f9;
+  border: 1px solid #c9cbe2;
   padding: 4px 10px 4px 10px;
-  border-radius: 7px;
+  border-radius: 5px;
+  box-shadow: 1px 1px 4px 0px #c9cbe294;
 }
 
 /* Footer */
@@ -318,23 +321,21 @@ body {
 }
 
 .fa-github:before {
-  color: transparent;
-  background-image: url(https://flagicons.lipis.dev/flags/4x3/us.svg);
-  text-shadow: none;
-  padding: 0px 8px 0px 0px;
-  background-repeat: no-repeat;
-  background-size: 25px auto;
-  box-shadow: 1px 1px 2px 0px #00000073;
+  color: #16a5ff;
+  content: "EN";
+  font-family: sans-serif;
+  font-weight: 900;
+  font-size: 18px;
+  text-decoration: underline;
 }
 
 .fa-globe:before {
-  color: transparent;
-  background-image: url(https://flagicons.lipis.dev/flags/4x3/mx.svg);
-  text-shadow: none;
-  padding: 0px 8px 0px 0px;
-  background-repeat: no-repeat;
-  background-size: 25px auto;
-  box-shadow: 1px 1px 2px 0px #00000073;
+  color: #16a5ff;
+  content: "ES";
+  font-family: sans-serif;
+  font-weight: 900;
+  font-size: 18px;
+  text-decoration: underline;
 }
 
 @media (max-width: 600px) {
