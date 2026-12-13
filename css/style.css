@@ -325,8 +325,14 @@ body {
   content: "EN";
   font-family: sans-serif;
   font-weight: 900;
-  font-size: 18px;
+  font-size: 13px;
+  font-style: normal;
   text-decoration: underline;
+  padding: 3px 6px 4px 6px;
+  border-radius: 19px;
+  background: #f5f5f9;
+  border: 1px solid #c9cbe2;
+  box-shadow: 1px 1px 4px 0px #c9cbe294;
 }
 
 .fa-globe:before {
@@ -334,8 +340,14 @@ body {
   content: "ES";
   font-family: sans-serif;
   font-weight: 900;
-  font-size: 18px;
+  font-size: 13px;
+  font-style: normal;
   text-decoration: underline;
+  padding: 3px 6px 4px 6px;
+  border-radius: 19px;
+  background: #f5f5f9;
+  border: 1px solid #c9cbe2;
+  box-shadow: 1px 1px 4px 0px #c9cbe294;
 }
 
 @media (max-width: 600px) {
